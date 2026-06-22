@@ -16,7 +16,7 @@ jobs:
     steps:
       # Checkout repository to access go.mod and other project files
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # Set up Go with version from go.mod
       - name: Set up Go
